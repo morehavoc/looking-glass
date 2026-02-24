@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "Contextual Alt Text",
   "version": "1.0.0",
-  "description": "Generate ADA-compliant alt text for images using surrounding page context and AI vision.",
+  "description": "Generate contextual alt text for images using surrounding page context and AI vision.",
   "permissions": ["contextMenus", "activeTab", "storage", "scripting"],
   "background": {
     "service_worker": "background.js"

@@ -1,8 +1,10 @@
 # Looking Glass
 
-A Chrome extension that generates ADA-compliant alt text for images using their surrounding page context and AI vision.
+A Chrome extension that helps you write better alt text for images by using their surrounding page context and AI vision.
 
 Right-click any image on a web page, select **Generate Alt Text**, and get contextual, screen-reader-friendly descriptions that connect the image to the article it lives in.
+
+> **Note:** This tool generates *suggestions* based on ADA/WCAG best practices, but AI can make mistakes. Always review the output before using it. This is an assistive tool, not a compliance guarantee.
 
 ## Why This Exists
 
@@ -14,7 +16,7 @@ Looking Glass reads ~800 words of surrounding text on each side of an image, fin
 
 - **Right-click any image** to generate alt text via context menu
 - **Contextual** -- uses ~800 words of surrounding text, headings, captions, and page title
-- **Two versions** -- full ADA-compliant alt text (1-2 sentences) and a short version (under 125 characters for headlines/thumbnails)
+- **Two versions** -- full alt text (1-2 sentences) and a short version (under 125 characters for headlines/thumbnails)
 - **Existing alt text aware** -- includes current alt text in the prompt so the AI can improve on it
 - **Editable system prompt** -- customize the AI's behavior from the extension popup
 - **Works in iframes** -- including CMS editors like Ghost
@@ -44,7 +46,7 @@ Looking Glass reads ~800 words of surrounding text on each side of an image, fin
 Click the extension icon to open settings:
 
 - **API Key** -- your Anthropic API key (stored locally in Chrome, never sent anywhere except the Anthropic API)
-- **System Prompt** -- the instructions the AI follows when writing alt text. The default is tuned for ADA/WCAG compliance. Adjust for tone, verbosity, or domain-specific needs.
+- **System Prompt** -- the instructions the AI follows when writing alt text. The default follows ADA/WCAG best practices. Adjust for tone, verbosity, or domain-specific needs.
 
 ## How It Works
 

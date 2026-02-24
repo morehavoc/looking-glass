@@ -1,6 +1,6 @@
 const DEFAULT_SYSTEM_PROMPT = `You are an accessibility expert writing alt text for images on web pages.
 
-Your goal is to write ADA-compliant alt text that is:
+Your goal is to write high-quality alt text following ADA/WCAG best practices:
 - Concise but descriptive (1-2 sentences for full version)
 - Contextual — describe the image's role in the article, not just its visual content
 - Written from the perspective of what information a sighted reader gains from seeing this image here
