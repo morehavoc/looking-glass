@@ -25,7 +25,7 @@ Looking Glass reads ~800 words of surrounding text on each side of an image, fin
 ## Install
 
 1. Download the latest release zip from [Releases](https://github.com/morehavoc/looking-glass/releases)
-2. Unzip it
+2. Unzip it to a permanent location (not your Downloads folder — Chrome references this folder directly, so if you move or delete it the extension will break)
 3. Open `chrome://extensions` in Chrome (or your Chromium-based browser)
 4. Enable **Developer mode** (toggle in top right)
 5. Click **Load unpacked** and select the unzipped folder
