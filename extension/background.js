@@ -202,7 +202,7 @@ async function callClaude(apiKey, systemPrompt, userText, imageData) {
       'anthropic-dangerous-direct-browser-access': 'true',
     },
     body: JSON.stringify({
-      model: 'claude-sonnet-4-20250514',
+      model: 'claude-sonnet-4-6', // unpinned alias; don't re-pin to a dated version (those get retired)
       max_tokens: 300,
       system: systemPrompt,
       messages: [
